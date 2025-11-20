@@ -1,0 +1,8 @@
+{
+    "name": "task-cli",
+    "description": "CLI simples de tarefas para estudos em D",
+    "authors": ["Seu Nome"],
+    "license": "proprietary",
+    "targetType": "executable",
+    "sourcePaths": ["src"]
+}
